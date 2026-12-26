@@ -1,8 +1,8 @@
 # Mes projets Web ♡
 
-Bienvenue dans mon dépôt GitHub !
+Bienvenue!
 
-Ce dépôt regroupe mes différents travaux pratiques réalisés dans le cadre du cours de Programmation Web, en utilisant HTML, CSS et JavaScript.
+Ce dépôt regroupe mes différents travaux pratiques réalisés dans le cadre du TP de Programmation Web
 
 ## 🌐 Consulter mes projets
 
