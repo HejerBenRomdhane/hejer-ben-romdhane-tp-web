@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tebsi – Restaurant tunisien</title>
+  <meta name="description" content="Tebsi, cuisine tunisienne maison : couscous, fricassé, mlawi, brik et pâtisseries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="entete">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#accueil" class="logo" aria-label="Tebsi – accueil">
+        <img src="images/logo.png" alt="Logo Tebsi">
+      </a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="menu" id="menu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation" class="bouton-nav">Réserver</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-contenu">
+        <p class="hero-mot" lang="ar" dir="rtl">أهلا وسهلا</p>
+        <h1>Bienvenue chez Tebsi</h1>
+        <p class="hero-sous">Couscous roulé à la main, fricassé tout chaud, mlawi doré à la plaque. La cuisine tunisienne, servie comme chez nous.</p>
+        <div class="hero-actions">
+          <a href="#reservation" class="bouton">Réserver une table</a>
+          <a href="#carte" class="bouton bouton-blanc">Voir la carte</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="carte">
+      <div class="section-titre">
+        <h2>La carte</h2>
+        <p>Prix en dinars tunisiens (DT), service compris.</p>
+      </div>
+
+      <div class="grille-plats">
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="coucousA.jpg">
+            <img src="images/coucousA.jpg" alt="Couscous à l'agneau" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Couscous à l'agneau</h3><span class="prix">28 DT</span></div>
+            <p>Semoule fine, agneau fondant, carottes, courgettes, pois chiches et sauce à la harissa maison.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="couscous.jpg">
+            <img src="images/couscous.jpg" alt="Couscous au poisson" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Couscous au poisson</h3><span class="prix">32 DT</span></div>
+            <p>Mérou mijoté dans une sauce rouge relevée, légumes d'hiver et olives.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="Fricasse.jpg">
+            <img src="images/Fricasse.jpg" alt="Fricassé tunisien" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Fricassé</h3><span class="prix">4,5 DT</span></div>
+            <p>Petit pain frit, thon, œuf dur, pommes de terre, olives, harissa et citron confit.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="mlawi.jpg">
+            <img src="images/mlawi.jpg" alt="Mlawi garni" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Mlawi garni</h3><span class="prix">7 DT</span></div>
+            <p>Galette feuilletée dorée à la plaque, fourrée au thon, fromage, œuf et harissa.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="brik.jpg">
+            <img src="images/brik.jpg" alt="Brik à l'œuf" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Brik à l'œuf</h3><span class="prix">5 DT</span></div>
+            <p>Feuille croustillante, œuf coulant, thon, câpres et persil.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="lablebi.jpg">
+            <img src="images/lablebi.jpg" alt="Lablabi" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Lablabi</h3><span class="prix">9 DT</span></div>
+            <p>Soupe de pois chiches à l'ail et au cumin, pain rassis, œuf, thon et huile d'olive.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="salade.jpg">
+            <img src="images/salade.jpg" alt="Salade méchouia" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Salade méchouia</h3><span class="prix">8 DT</span></div>
+            <p>Poivrons et tomates grillés, ail, carvi et huile d'olive, servie avec du thon.</p>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="img-slot plat-img" data-nom="makroud.jpg">
+            <img src="images/makroud.jpg" alt="Makroud au miel" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="plat-corps">
+            <div class="plat-tete"><h3>Makroud au miel</h3><span class="prix">6 DT</span></div>
+            <p>Losange de semoule fourré aux dattes, frit puis trempé dans le miel. Servi avec un thé à la menthe.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section-ciel" id="galerie">
+      <div class="section">
+        <div class="section-titre">
+          <h2>Galerie</h2>
+          <p>Notre salle, nos plats, nos moments de partage.</p>
+        </div>
+        <div class="grille-galerie">
+          <div class="img-slot galerie-img" data-nom="g1.jpg">
+            <img src="images/g1.jpg" alt="Photo du restaurant 1" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="img-slot galerie-img" data-nom="g2.avif">
+            <img src="images/g2.avif" alt="Photo du restaurant 2" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="img-slot galerie-img" data-nom="g3.jpg">
+            <img src="images/g3.jpg" alt="Photo du restaurant 3" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="img-slot galerie-img" data-nom="g4.jpg">
+            <img src="images/g4.jpg" alt="Photo du restaurant 4" loading="lazy" onerror="this.remove()">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-bleue" id="apropos">
+      <div class="apropos">
+        <div>
+          <h2>À propos</h2>
+          <p>Le tebsi (طبسي), c'est le grand plat rond posé au milieu de la table, celui où l'on sert le couscous et où chacun se sert. Notre restaurant est né de cette idée : un repas qui se partage. Aujourd'hui, nous cuisinons les recettes de la famille avec la même patience.</p>
+          <p>La semoule est roulée chaque matin. Les épices sont moulues à la maison. Le fricassé et le mlawi sont préparés à la commande, pour arriver chauds à table.</p>
+          <ul class="chiffres">
+            <li><strong>1998</strong> ouverture de la première table</li>
+            <li><strong>100 %</strong> huile d'olive tunisienne</li>
+            <li><strong>7 j/7</strong> couscous préparé sur place</li>
+          </ul>
+        </div>
+        <div class="img-slot apropos-img" data-nom="chef.jpg">
+          <img src="images/chef.jpg" alt="L'équipe de Tebsi en cuisine" loading="lazy" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reservation">
+      <div class="section-titre">
+        <h2>Réserver une table</h2>
+        <p>Remplissez le formulaire, nous confirmons votre réservation par téléphone.</p>
+      </div>
+
+      <form class="formulaire" id="form-resa" novalidate>
+        <div class="champ">
+          <label for="nom">Nom et prénom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" aria-describedby="err-nom">
+          <p class="erreur" id="err-nom" role="alert"></p>
+        </div>
+
+        <div class="champ">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" aria-describedby="err-date">
+          <p class="erreur" id="err-date" role="alert"></p>
+        </div>
+
+        <div class="champ">
+          <label for="personnes">Nombre de personnes</label>
+          <input type="number" id="personnes" name="personnes" min="1" max="12" inputmode="numeric" aria-describedby="err-personnes">
+          <p class="erreur" id="err-personnes" role="alert"></p>
+        </div>
+
+        <button type="submit" class="bouton">Envoyer la demande</button>
+        <p class="succes" id="succes" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="pied-grille">
+      <div>
+        <h2 class="pied-titre">Horaires</h2>
+        <ul class="liste-simple">
+          <li><span>Lundi – Jeudi</span> 12h00 – 23h00</li>
+          <li><span>Vendredi – Dimanche</span> 12h00 – 00h00</li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="pied-titre">Coordonnées</h2>
+        <address>
+          12 rue de la Médina, Tunis<br>
+          <a href="tel:+21671000000">+216 71 000 000</a><br>
+          <a href="mailto:contact@tebsi.tn">contact@tebsi.tn</a>
+        </address>
+      </div>
+      <div>
+        <h2 class="pied-titre">Tebsi</h2>
+        <p>Cuisine tunisienne maison, à déguster sur place ou à emporter.</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 Tebsi – Projet universitaire fictif, ESEN La Manouba.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="jeu">
+    <h1>Pierre – Feuille – Ciseaux</h1>
+    <p class="sous-titre">Le premier à 5 points gagne la partie !</p>
+
+    <section class="scores">
+      <div class="score-carte">
+        <span class="score-nom">Joueur</span>
+        <span class="score-valeur" id="score-joueur">0</span>
+      </div>
+      <div class="score-vs">VS</div>
+      <div class="score-carte">
+        <span class="score-nom">Ordinateur</span>
+        <span class="score-valeur" id="score-ordi">0</span>
+      </div>
+    </section>
+
+    <section class="arene">
+      <div class="choix-affiche" id="choix-joueur">❔</div>
+      <div class="choix-affiche" id="choix-ordi">❔</div>
+    </section>
+
+    <p class="resultat" id="resultat">Faites votre choix !</p>
+
+    <section class="boutons">
+      <button class="btn-choix" data-choix="pierre" aria-label="Pierre">✊<span>Pierre</span></button>
+      <button class="btn-choix" data-choix="feuille" aria-label="Feuille">✋<span>Feuille</span></button>
+      <button class="btn-choix" data-choix="ciseaux" aria-label="Ciseaux">✌️<span>Ciseaux</span></button>
+    </section>
+
+    <button class="btn-reset" id="btn-reset">🔄 Rejouer / Réinitialiser</button>
+
+    <section class="historique">
+      <h2>Historique des manches</h2>
+      <ul id="liste-historique">
+        <li class="vide">Aucune manche jouée pour le moment.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
