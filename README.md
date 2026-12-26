@@ -14,7 +14,7 @@ Ce dépôt regroupe mes différents travaux pratiques réalisés dans le cadre d
 - Site Web Restaurant
 - Liste de tâches (To-Do List)
 - Convertisseur
-- Autres travaux pratiques
+- jeu Pierre, Ciseaux, Feuille
 
 ## Technologies utilisées
 
