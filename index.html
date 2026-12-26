@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Projects</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5fa;
+            color: #382d40;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 20px;
+            background: #765486;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #eee3f3;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 27px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(118,84,134,0.15);
+        }
+
+        .card .icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 22px;
+        }
+
+        .card a {
+            display: inline-block;
+            text-decoration: none;
+            background: #765486;
+            color: white;
+            padding: 11px 23px;
+            border-radius: 25px;
+            font-size: 14px;
+        }
+
+        .card a:hover {
+            background: #583b68;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #887b90;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Web Projects ♡</h1>
+        <p>Welcome to my web development portfolio</p>
+    </header>
+
+    <main>
+        <h2 class="section-title">Explore My Projects</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <div class="icon">👩🏻‍💻</div>
+                <h2>My CV</h2>
+                <p>My personal CV website.</p>
+                <a href="Hejer%20Ben%20Romdhane%20BI%20G1-Tp-Web/Mon%20Cv%20p2/index.html">Visit Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🍽️</div>
+                <h2>Restaurant</h2>
+                <p>A restaurant website project.</p>
+                <a href="Hejer%20Ben%20Romdhane%20BI%20G1-Tp-Web/Restaurant%20p4/index.html">Visit Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">📝</div>
+                <h2>To-Do List</h2>
+                <p>A simple task management website.</p>
+                <a href="Hejer%20Ben%20Romdhane%20BI%20G1-Tp-Web/Todo%20list%20p3/index.html">Visit Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🔄</div>
+                <h2>Converter</h2>
+                <p>A conversion tool project.</p>
+                <a href="Hejer%20Ben%20Romdhane%20BI%20G1-Tp-Web/Conversseur%20p5/index.html">Visit Project</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">📄</div>
+                <h2>Project 1</h2>
+                <p>Pierre Deuxaux project.</p>
+                <a href="Hejer%20Ben%20Romdhane%20BI%20G1-Tp-Web/pierre%20deuxaux%20feuille%20p1/index.html">Visit Project</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Created with ♡ | Web Development Projects</p>
+    </footer>
+
+</body>
+</html>
