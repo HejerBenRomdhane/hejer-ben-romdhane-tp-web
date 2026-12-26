@@ -1,10 +1,10 @@
 # Bienvenue dans mes projets Web ♡
 
-Ce dépôt regroupe mes différents projets réalisés dans le cadre du tp de Programmation Web.
+Ce dépôt regroupe mes différents travaux pratiques réalisés dans le cadre du cours de Programmation Web.
 
 ## 🌐 Découvrir mes projets
 
-**[Cliquez ici pour accéder à mon portfolio et découvrir mes projets](https://hejerbenromdhane.github.io/hejer-ben-romdhane-tp-web/)**
+[**Cliquez ici pour accéder à mon portfolio**](https://hejerbenromdhane.github.io/hejer-ben-romdhane-tp-web/)
 
 ## Mes réalisations
 
@@ -19,4 +19,3 @@ Ce dépôt regroupe mes différents projets réalisés dans le cadre du tp de Pr
 - HTML5
 - CSS3
 - JavaScript
-
