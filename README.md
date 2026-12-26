@@ -1,20 +1,18 @@
-# Mes projets Web ♡
+# Bienvenue dans mes projets Web ♡
 
-Bienvenue!
+Ce dépôt regroupe mes différents projets réalisés dans le cadre du tp de Programmation Web.
 
-Ce dépôt regroupe mes différents travaux pratiques réalisés dans le cadre du TP de Programmation Web
+## 🌐 Découvrir mes projets
 
-## 🌐 Consulter mes projets
+**[Cliquez ici pour accéder à mon portfolio et découvrir mes projets](https://hejerbenromdhane.github.io/hejer-ben-romdhane-tp-web/)**
 
-**[Cliquez ici pour découvrir mes projets Web](https://hejerbenromdhane.github.io/hejer-ben-romdhane-tp-web/)**
+## Mes réalisations
 
-## Liste des projets
-
-- Site Web CV personnel
+- Mon CV
 - Site Web Restaurant
-- Liste de tâches (To-Do List)
+- Liste de tâches
 - Convertisseur
-- jeu Pierre, Ciseaux, Feuille
+- Pierre, Ciseaux, Feuille
 
 ## Technologies utilisées
 
