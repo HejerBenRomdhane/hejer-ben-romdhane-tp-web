@@ -4,7 +4,7 @@ Ce dépôt regroupe mes différents travaux pratiques réalisés dans le cadre d
 
 ## 🌐 Découvrir mes projets
 
-[**Cliquez ici pour accéder à mon portfolio**](https://hejerbenromdhane.github.io/hejer-ben-romdhane-tp-web/)
+[ Cliquez ici pour accéder à mon portfolio ](https://hejerbenromdhane.github.io/hejer-ben-romdhane-tp-web/)
 
 ## Mes réalisations
 
